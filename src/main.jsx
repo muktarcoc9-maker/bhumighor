@@ -1451,12 +1451,13 @@ function App() {
 
         <div style={{ display: activePage === 'dashboard' ? 'block' : 'none' }}>
         <>
-        <section className="bh-hero" id="dashboard">
-          <div><span>আপনার জমির ডিজিটাল নথিঘর</span><h2>আপনার সকল জমির তথ্য এক জায়গায়</h2><p>নিরাপদে সংরক্ষণ করুন, সহজে খুঁজে নিন এবং প্রয়োজনমতো রিপোর্ট তৈরি করুন।</p></div>
-          <img src="/logo.png" alt="ভূমিঘর লোগো" />
+         <section className="bh-hero" id="dashboard">
+          <img
+            src="/hero-banner.png"
+            alt="ভূমিঘর — ডিজিটাল জমির নথিঘর"
+            className="bh-hero-banner"
+          />
         </section>
-
-
 
         <section className="bh-stat-grid" aria-label="জমির সারসংক্ষেপ">
           <article className="bh-stat bh-stat-blue"><span className="bh-stat-icon">▤</span><div><small>মোট রেকর্ড</small><strong>{dashboardStats.recordCount.toLocaleString('bn-BD')}</strong><small>টি জমির তথ্য</small></div></article>
