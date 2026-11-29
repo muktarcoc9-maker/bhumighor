@@ -237,3 +237,33 @@ footer{text-align:center;color:#8b978e;padding:40px 0 20px;font-size:12px}.cente
   background-position: center bottom !important;
   background-repeat: no-repeat !important;
 }
+/* BHUMIGHOR Main Dashboard Banner */
+
+.bh-hero {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 0 20px 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+
+.bh-hero-banner {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  border-radius: 16px !important;
+}
+
+/* পুরোনো হিরো সেকশনের অতিরিক্ত উপাদান লুকানো */
+.bh-hero > div,
+.bh-hero > img:not(.bh-hero-banner) {
+  display: none !important;
+}
